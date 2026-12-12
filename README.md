@@ -72,13 +72,13 @@ Evaluates individual salesperson performance through:
 ## Dashboard Screenshots
 
 ### Overview
-![Sales Overview](Screenshots/powerbi%201.png)
+![Sales Overview](Screenshots/Overview.png)
 
-### Regional & Product Breakdown
-![Regional and Product Breakdown](Screenshots/powerbi%202.png)
+### Profit
+![Profit Breakdown](Screenshots/Profit.png)
 
-### Trend Analysis
-![Trend Analysis](Screenshots/Powerbi%203.png)
+### My Performance
+![My Performance](Screenshots/My%20Performance.png)
 
 ## Learning Reference
 
