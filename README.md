@@ -69,6 +69,17 @@ Evaluates individual salesperson performance through:
 
 - `https://app.powerbi.com/groups/me/reports/5ab7c9df-0b5b-4756-a2b6-1e5268c41836/ReportSection?experience=power-bi` – Complete Power BI report.
 
+## Dashboard Screenshots
+
+### Overview
+![Sales Overview](Screenshots/powerbi%201.png)
+
+### Regional & Product Breakdown
+![Regional and Product Breakdown](Screenshots/powerbi%202.png)
+
+### Trend Analysis
+![Trend Analysis](Screenshots/Powerbi%203.png)
+
 ## Learning Reference
 
 Based on Microsoft's PL-300 Power BI Data Analyst learning path, specifically the Design Power BI Reports module and associated hands-on lab.
